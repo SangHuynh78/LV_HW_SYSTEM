@@ -1,0 +1,19 @@
+# Bỏ qua toàn bộ folder 
+/LV_DISPLAY_5INCH/
+/LV_DISPLAY_8INCH_REF/
+
+# Bỏ folder History
+/LV_OBC_V120/01_DESIGN/History
+/LV_EXP_V120/01_DESIGN/EXP_HW_V3/History
+/LV_LD_V110/01_DESIGN/History
+/LV_PD_V112/01_DESIGN/History
+
+/LV_OBC_V120/01_DESIGN/__Previews
+/LV_EXP_V120/01_DESIGN/EXP_HW_V3/__Previews
+/LV_LD_V110/01_DESIGN/__Previews
+/LV_PD_V112/01_DESIGN/__Previews
+
+/LV_OBC_V120/08_3D/*.obj
+/LV_EXP_V120/08_3D/*.obj
+/LV_LD_V110/08_3D/*.obj
+/LV_PD_V112/08_3D/*.obj

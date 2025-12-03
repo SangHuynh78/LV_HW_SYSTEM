@@ -1,0 +1,20 @@
+Output: Gerber Files
+Type  : Gerber
+From  : Variant [[No Variations]] of Project [EXP_HW_V3.PrjPcb]
+   Generated File[COMM_V4_Legend_Top.gbr]
+   Generated File[COMM_V4_Paste_Top.gbr]
+   Generated File[COMM_V4_Soldermask_Top.gbr]
+   Generated File[COMM_V4_Copper_Signal_Top.gbr]
+   Generated File[COMM_V4_Copper_Signal_Bot.gbr]
+   Generated File[COMM_V4_Soldermask_Bot.gbr]
+   Generated File[COMM_V4_Paste_Bot.gbr]
+   Generated File[COMM_V4_Legend_Bot.gbr]
+   Generated File[COMM_V4_Pads_Top.gbr]
+   Generated File[COMM_V4_Pads_Bot.gbr]
+   Generated File[COMM_V4_Profile.gbr]
+
+
+Files Generated   : 11
+Documents Printed : 0
+
+Finished Output Generation At 11:21:51 PM On 9/2/2025
